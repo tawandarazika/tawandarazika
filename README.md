@@ -2,8 +2,10 @@
 ## Hi there 👋
 
 ### About Me
+
 I’m Tawanda Razika, Founder of KinWise NZ, where I specialise in developing custom tools that empower businesses and communities. My mission is to create solutions tailored to the unique needs of organisations, helping them enhance performance and deliver exceptional services.
-What I Do
+
+### What I Do
 
 Build custom business tools for operational efficiency and community impact
 Design solutions that solve complex business challenges
